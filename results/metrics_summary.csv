@@ -1,0 +1,5 @@
+model,K,n_dramas,catalog_coverage_pct,gini_index,long_tail_share_pct,avg_recommended_pop_score,unique_items_recommended
+TF-IDF Content-Based,5,1642,92.81,0.4599,85.33,7.67,1524
+Popularity Baseline,5,1642,0.37,0.997,0.0,9.12,6
+TF-IDF Content-Based,10,1642,98.72,0.4188,85.47,7.672,1621
+Popularity Baseline,10,1642,0.67,0.9939,0.0,9.08,11
