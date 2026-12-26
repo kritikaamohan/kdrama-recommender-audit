@@ -1,0 +1,10 @@
+=== K-Drama Catalog EDA Summary ===
+Source file: kdrama_list.csv
+Raw rows: 1647
+Clean unique titles: 1642
+Duplicates/blank titles removed: 5
+Columns: ['Unnamed: 0', 'Name', 'Year', 'Genre', 'Main Cast', 'Sinopsis', 'Score', 'Content Rating', 'Tags', 'Network', 'img url', 'Episode']
+Popularity/Rating col: Score | non-null: 1642 | mean: 7.693 | median: 7.700
+Empty Genres (Genre): 0 (0.0%)
+Empty Tags (Tags): 19 (1.2%)
+Empty Synopsis (Sinopsis): 5 (0.3%)
