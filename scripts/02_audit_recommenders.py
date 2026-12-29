@@ -89,11 +89,19 @@ def evaluate_recs(rec_lists, model_name, k):
 
 results = []
 for k in [5, 10]:
-    tfidf_recs = [np.argsort(-sim_matrix[i])[:k] for i in range(n_items)]
-    results.append(evaluate_recs(tfidf_recs, "TF-IDF Content-Based", k))
+  tfidf_recs = [
+      [idx for idx in np.argsort(-sim_matrix[i], kind="mergesort") if idx != i][
+          :k
+      ]
+      for i in range(n_items)
+  ]
+  results.append(evaluate_recs(tfidf_recs, "TF-IDF Content-Based", k))
 
-    pop_recs = [[idx for idx in pop_ranked_indices if idx != i][:k] for i in range(n_items)]
-    results.append(evaluate_recs(pop_recs, "Popularity Baseline", k))
+  pop_recs = [
+      [idx for idx in pop_ranked_indices if idx != i][:k]
+      for i in range(n_items)
+  ]
+  results.append(evaluate_recs(pop_recs, "Popularity Baseline", k))
 
 summary_df = pd.DataFrame(results)
 summary_df.to_csv(OUT_PATH, index=False)
