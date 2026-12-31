@@ -1,0 +1,11 @@
+catalogue_date,high_title,high_year,high_score,high_pop_rank,low_title,low_year,low_score,low_pop_rank,year_diff,shared_genres_count,shared_tags_count,pair_tfidf_sim
+2026-12-31,Move to Heaven,2021,9.2,1,The Sweet Blood,2021,6.7,1591,0,0,0,0.1006
+2026-12-31,Reply 1988,2015,9.1,2,Hi! School - Love On,2014,7.6,823,1,2,2,0.1289
+2026-12-31,Alchemy of Souls,2022,9.1,2,Dr. Park’s Clinic,2022,7.7,723,0,0,0,0.1044
+2026-12-31,Hospital Playlist,2020,9.1,2,Soul Plate,2019,7.5,927,1,0,5,0.1269
+2026-12-31,Weak Hero Class 1,2022,9.1,2,Love & Wish,2021,7.7,723,1,2,2,0.2198
+2026-12-31,Hospital Playlist Season 2,2021,9.1,2,Love (ft. Marriage and Divorce) Season 3,2022,6.9,1531,1,3,3,0.1772
+2026-12-31,Flower of Evil,2020,9.1,2,Tower of Babel,2019,7.3,1186,1,1,0,0.1363
+2026-12-31,Vincenzo,2021,9.0,8,Delayed Justice,2020,7.7,723,1,2,2,0.1069
+2026-12-31,Navillera,2021,9.0,8,"Legally, Dad",2020,7.2,1307,1,1,0,0.1096
+2026-12-31,Crash Landing on You,2019,9.0,8,Hide and Seek,2018,7.5,927,1,1,3,0.1759
