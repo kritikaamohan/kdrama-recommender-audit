@@ -9,6 +9,8 @@ Reproducible audit codebase for the KORA Winter Internship research study compar
 * **Cutoff Sensitivity:** **72** titles tie at `Score == 8.2` (~20.9% of the `>= 8.2` set), so head vs. long-tail boundaries are sensitive to tie-breaking and proxy definitions.
 * **Metadata Integrity:** **19** titles have empty `Tags` and **5** have empty `Sinopsis`, with **0** jointly empty records and **0** items having zero maximum cosine similarity in the TF-IDF graph.
 
+*Note: `pop_rank` uses `method="min"` (ties share the lowest rank, so multiple `Score = 9.1` titles appear as `#2`). Zero genre/tag overlap in pairs such as Move to Heaven–The Sweet Blood reflects genuine metadata/domain differences despite matching within a ±1 release-year window and top TF-IDF similarity.*
+
 ## Repository Structure
 
 ```text
