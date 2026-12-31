@@ -10,8 +10,6 @@ Reproducible audit codebase for the KORA Winter Internship research study compar
 - **Metadata Integrity:** **19** titles have empty `Tags` and **5** have empty `Sinopsis`, with **0** jointly empty records and **0** items having zero maximum cosine similarity in the TF-IDF graph. Source CSV data contains double-comma (`,,`) tag delimiters and curly apostrophes (e.g., `Dr. Park’s Clinic`).
 - **Reproducibility (Personalization & Location):** This static snapshot audit (`kdrama_clean.csv`, snapshot `2026-12-31`) does not include live user watch history, collaborative filtering, or CTR feedback; regional licensing and location-based catalog availability also affect reproducibility across OTT platforms.
 
-*Note: `pop_rank` uses `method="min"` (ties share the lowest rank, so multiple `Score = 9.1` titles appear as `#2`). Zero genre/tag overlap in pairs such as Move to Heaven–The Sweet Blood reflects genuine metadata/domain differences despite matching within a ±1 release-year window and top TF-IDF similarity.*
-
 ## Repository Structure
 
 ```text
@@ -76,10 +74,5 @@ python scripts/05_paired_audit.py
 
 ## Current Status
 
-<<<<<<< HEAD
-* **Completed:** Recommender audit metrics (`results/metrics_summary.csv`), comparative figures (`results/figures/`), and sensitivity checks (`results/sensitivity_summary.txt`).
-* **Remaining:** Finalize the research paper draft (Abstract, Methodology, Results, Limitations/Discussion), incorporate mentor feedback, and verify final references ahead of the **January 19, 2027** deadline.
-=======
 - **Completed:** Recommender audit metrics (`results/metrics_summary.csv`), comparative figures (`results/figures/`), sensitivity checks (`results/sensitivity_summary.txt`), and paired drama audit (`results/paired_audit_table.csv`).
 - **Remaining:** Finalize the research paper draft (Abstract, Methodology, Results, Limitations/Discussion), incorporate mentor feedback, and verify final references ahead of the **January 19, 2027** deadline.
->>>>>>> 57960e8 (Add paired audit script, results table, and reproducibility notes)
